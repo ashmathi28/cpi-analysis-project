@@ -1,0 +1,11 @@
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Mac ZIP extraction metadata
+__MACOSX/
+
+# Temporary files
+*.tmp
+*.temp
