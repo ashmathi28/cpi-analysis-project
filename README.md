@@ -19,8 +19,8 @@ An exploratory data analysis project studying changes in India's Consumer Price 
 
 The project includes the original and cleaned Excel workbooks:
 
-- `cpi_raw_data.xlsx` — raw CPI data, with 3,696 data rows and 11 columns.
-- `cpi_cleaned_data.xlsx` — cleaned analysis dataset, with 2,112 data rows and 9 columns, covering 132 months from January 2015 to December 2025.
+- [Raw CPI dataset](data/cpi_raw_data.xlsx) — 3,696 data rows and 11 columns.
+- [Cleaned CPI dataset](data/cpi_cleaned_data.xlsx) — 2,112 data rows and 9 columns, covering 132 months from January 2015 to December 2025.
 
 The cleaned workbook contains fields for Date, Year, Month, State, Sector, Group, Subgroup, CPI and Inflation.
 
@@ -48,23 +48,23 @@ The supplied cleaned dataset contains only `All India` for State and `Combined` 
 
 These are findings as documented in the supplied project report and dashboard materials; they are not independently recalculated in this README.
 
-## Dashboard previews and outputs
-
 ### Raw and cleaned data
 
 | Raw dataset | Cleaned dataset |
 |---|---|
-| ![Raw CPI data](raw_data.png) | ![Cleaned CPI data](cleaned_data.png) |
+| ![Raw CPI data](images/raw_data.png) | ![Cleaned CPI data](images/cleaned_data.png) |
 
 ### Dashboard exports
 
-- [Dashboard 1 – Trend and Category Analysis](Dashboard%201.pdf)
-- [Dashboard 2 – Shocks, Patterns and Outlook](Dashboard%202.pdf)
-- [Tableau packaged workbook](cpi_book_dashboard.twbx)
-- [Final project report](cpi_final.pdf)
-- [Updated project workflow handbook](CPI_Project_Workflow_Handbook_Updated.pdf)
+- [Dashboard 1 – Trend and Category Analysis](dashboards/Dashboard%201.pdf)
+- [Dashboard 2 – Shocks, Patterns and Outlook](dashboards/Dashboard%202.pdf)
+- [Tableau packaged workbook](dashboards/cpi_book_dashboard.twbx)
+- [Final project report](reports/cpi_final.pdf)
+- [Updated project workflow handbook](reports/CPI_Project_Workflow_Handbook_Updated.pdf)
 
-To explore the packaged workbook interactively, open `cpi_book_dashboard.twbx` using Tableau Desktop or Tableau Reader, subject to software availability and compatibility.
+To explore the packaged workbook interactively, open
+`dashboards/cpi_book_dashboard.twbx` using Tableau Desktop or Tableau Reader,
+subject to software availability and compatibility.
 
 ## Tools used
 
@@ -76,23 +76,28 @@ To explore the packaged workbook interactively, open `cpi_book_dashboard.twbx` u
 
 ```text
 cpi-analysis-project/
-├── cpi_raw_data.xlsx
-├── cpi_cleaned_data.xlsx
-├── cpi_book_dashboard.twbx
-├── cpi_final.pdf
-├── CPI_Project_Workflow_Handbook_Updated.pdf
-├── Dashboard 1.pdf
-├── Dashboard 2.pdf
-├── raw_data.png
-├── cleaned_data.png
-└── README.md
+├── data/
+│   ├── cpi_raw_data.xlsx
+│   └── cpi_cleaned_data.xlsx
+├── dashboards/
+│   ├── cpi_book_dashboard.twbx
+│   ├── Dashboard 1.pdf
+│   └── Dashboard 2.pdf
+├── reports/
+│   ├── cpi_final.pdf
+│   └── CPI_Project_Workflow_Handbook_Updated.pdf
+├── images/
+│   ├── raw_data.png
+│   └── cleaned_data.png
+├── README.md
+└── .gitignore
 ```
 
 ## How to use this repository
 
 1. Download or clone this repository.
 2. Open the Excel workbooks to inspect the raw and cleaned datasets.
-3. Open `cpi_book_dashboard.twbx` in Tableau to explore the dashboards.
+3. Open `dashboards/cpi_book_dashboard.twbx` in Tableau to explore the dashboards.
 4. Refer to the dashboard PDFs and final report for the documented analysis and conclusions.
 
 ## Project deliverables
